@@ -18,7 +18,7 @@ Pull requests welcome for supporting further slide types.
 
 Needs `lualatex` or `xelatex` in order to support TTF fonts.  For
 example on Ubuntu 22.04 the package `texlive-latex-recommended` should
-bring along everything needded.
+bring along everything needed.
 
 ## Usage
 
@@ -47,3 +47,26 @@ lualatex example.tex
 
 Check [example.tex](example.tex) for a full LaTeX example, and
 see [example.pdf](example.pdf) for the resulting PDF file.
+
+## Markdown support
+
+**NOTE:** Markdown support is still very much in progress and many features don't work yet.
+
+Special pandoc Markdown syntax is documented here:
+https://pandoc.org/MANUAL.html#pandocs-markdown
+
+Using `pandoc` and the [`template.tex`](template.tex) file you can generate the LaTeX
+file from a Markdown file:
+
+```bash
+pandoc -t beamer --template template.tex -o example-markdown.tex example-markdown.md
+```
+
+To directly create the PDF:
+
+```bash
+pandoc -t beamer --template template.tex --pdf-engine=lualatex \
+    -o example.pdf example-markdown.md
+```
+
+See [example-markdown.md](example-markdown.md) for the example Markdown file. You can also use the adapt the included [`Makefile`](Makefile).
