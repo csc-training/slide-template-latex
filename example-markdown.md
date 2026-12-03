@@ -17,3 +17,11 @@ date:
 - More text here
   - Yes, indeed
   - This is a link: [CSC's web page](https://www.csc.fi)
+
+<!-- Special pandoc Markdown is documented here: https://pandoc.org/MANUAL.html#pandocs-markdown -->
+
+<!-- Backslash followed by a newline forms a hard line break. -->
+
+\
+
+![CSC logo](images/CSC_2012_LOGO_RGB.pdf)

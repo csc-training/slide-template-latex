@@ -50,18 +50,22 @@ see [example.pdf](example.pdf) for the resulting PDF file.
 
 ## Markdown support
 
+**NOTE:** Markdown support is still very much in progress and many features don't work yet.
+
+Special pandoc Markdown syntax is documented here:
+https://pandoc.org/MANUAL.html#pandocs-markdown
+
 Using `pandoc` and the [`template.tex`](template.tex) file you can generate the LaTeX
 file from a Markdown file:
 
 ```bash
-pandoc -t beamer --template template.tex --slide-level=2 --pdf-engine=lualatex \
-    -o example-markdown.tex example-markdown.md
+pandoc -t beamer --template template.tex -o example-markdown.tex example-markdown.md
 ```
 
-or directly to PDF:
+To directly create the PDF:
 
 ```bash
-pandoc -t beamer --template template.tex --slide-level=2 --pdf-engine=lualatex \
+pandoc -t beamer --template template.tex --pdf-engine=lualatex \
     -o example.pdf example-markdown.md
 ```
 
